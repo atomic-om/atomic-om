@@ -23,29 +23,29 @@
   <tr>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/atomic-om/SenpaiList">SenpaiList API</a>
+        <a href="https://github.com/atomic-om/cloud-bucket">CloudBucket</a>
       </h3>
       <p>
         <img src="https://img.shields.io/badge/Visibility-Public-9ece6a?style=flat-square" alt="Public" />
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       </p>
       <p>
-        Backend tracking and discovery service integrated with the <strong>AniList API</strong>.
+        Cloud storage backend and web drive powered by <strong>PostgreSQL</strong> and <strong>S3-compatible object storage</strong>.
       </p>
       <ul>
-        <li>External catalog discovery & metadata sync</li>
-        <li>JWT authentication & user profile endpoints</li>
-        <li>Dockerized MySQL & Gradle build workflow</li>
+        <li><strong>Storage & Sharing:</strong> Nested folders, S3/RustFS object storage, and public share links</li>
+        <li><strong>Auth & Search:</strong> Stateless JWT security, paginated file search, and storage summaries</li>
+        <li><strong>Stack & Docs:</strong> SpringDoc OpenAPI 3.0 UI, transactional cleanup, and Docker Compose</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>
-        Vebrank API
+        <a href="https://github.com/atomic-om/vebrank">Vebrank</a>
       </h3>
       <p>
-        <img src="https://img.shields.io/badge/Visibility-Private-f7768e?style=flat-square" alt="Private" />
+        <img src="https://img.shields.io/badge/Visibility-Public-9ece6a?style=flat-square" alt="Public" />
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -70,7 +70,7 @@
 | :--- | :--- |
 | 🧩 **Backend Architecture** | Layered design with clean DTO boundaries |
 | 🔐 **Secure REST APIs** | Stateless Spring Security + JWT auth, input validation |
-| 🗄️ **Data & Persistence** | Relational schema design in MySQL |
+| 🗄️ **Data & Persistence** | Relational schema design in MySQL & PostgreSQL |
 | 🐳 **Containerized Workflows** | Reproducible local and production environments with Docker |
 
 ---
@@ -78,7 +78,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,docker,python,git,github,linux,postman,idea&perline=5" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,docker,python,git,github,linux,postman&perline=5" alt="Tech Stack" />
 </p>
 
 ---
